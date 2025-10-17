@@ -15,8 +15,8 @@
 
     <footer class="app-footer">
       <div class="footer-content">
-        <span>© {{ currentYear }} Fajar Sodik · </span>
-        <a href="https://www.rakamin.com/virtual-internship-experience/task/front-end-developer-core-insiative/34784" target="_blank" rel="noopener noreferrer">VIX Core Initiative</a>
+        <span>© {{ currentYear }} Fajar Sodik · Rakamin Core Initiative VIX Front End · </span>
+        <a href="https://www.rakamin.com/virtual-internship-experience/task/front-end-developer-core-insiative/34784" target="_blank" rel="noopener noreferrer">Program Link</a>
         <span> · </span>
         <a href="https://github.com/fajarsodik-ut" target="_blank" rel="noopener noreferrer">GitHub</a>
       </div>
