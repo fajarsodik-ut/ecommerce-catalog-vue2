@@ -2,7 +2,7 @@
 
 ## 🌐 Live Demo
 
-**[Lihat Demo →](https://ecomrerce-rakamin-catalog.netlify.app/)**
+**[Lihat Demo →](https://rakamin-ecommerce-vue2.netlify.app/)**
 
 Aplikasi sudah di-deploy dan dapat diakses secara online melalui Netlify.
 
@@ -138,7 +138,7 @@ Proyek ini dikembangkan sebagai bagian dari Virtual Internship Experience (VIX) 
 
 Aplikasi ini di-deploy menggunakan Netlify dengan continuous deployment dari repository GitHub.
 
-- **Live URL**: [https://ecomrerce-rakamin-catalog.netlify.app/](https://ecomrerce-rakamin-catalog.netlify.app/)
+- **Live URL**: [https://rakamin-ecommerce-vue2.netlify.app/](https://rakamin-ecommerce-vue2.netlify.app/)
 - **Platform**: Netlify
 - **Auto Deploy**: Setiap push ke branch `main` akan otomatis ter-deploy
 
